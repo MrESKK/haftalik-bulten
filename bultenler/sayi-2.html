@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Haftalık Bülten | 5–10 Ekim 2026</title>
+  <style>
+    @page { size: A4; margin: 16mm 18mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Georgia', 'Times New Roman', serif;
+      font-size: 10pt;
+      line-height: 1.78;
+      color: #1a1a1a;
+      background: #ffffff;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    /* ─── HEADER ─── */
+    .header {
+      background: #0f172a;
+      color: white;
+      padding: 26px 32px 20px;
+    }
+    .header-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+    }
+    .header h1 {
+      font-size: 19pt;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      color: #f1f5f9;
+    }
+    .header .sayi {
+      font-size: 8pt;
+      color: #64748b;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-top: 3px;
+    }
+    .header .date {
+      font-size: 9pt;
+      color: #94a3b8;
+      text-align: right;
+      letter-spacing: 0.5px;
+    }
+    .header .tagline {
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid #1e3a5f;
+      font-size: 9.5pt;
+      color: #cbd5e1;
+      font-style: italic;
+      line-height: 1.65;
+    }
+
+    /* ─── SECTION ─── */
+    .section {
+      padding: 18px 32px 14px;
+      border-bottom: 1px solid #e2e8f0;
+    }
+    .section:last-of-type { border-bottom: none; }
+
+    .section-title {
+      font-size: 9.5pt;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #0f172a;
+      border-bottom: 2px solid #0f172a;
+      padding-bottom: 5px;
+      margin-bottom: 13px;
+    }
+
+    p { margin-bottom: 9px; text-align: justify; }
+    p:last-child { margin-bottom: 0; }
+    strong { color: #0f172a; }
+
+    /* ─── CHART ─── */
+    .chart {
+      margin: 13px 0 10px;
+      text-align: center;
+      page-break-inside: avoid;
+    }
+    .chart img {
+      max-width: 100%;
+      max-height: 240px;
+      object-fit: contain;
+      border: 1px solid #e2e8f0;
+      border-radius: 3px;
+    }
+    .chart-caption {
+      font-size: 7.5pt;
+      color: #64748b;
+      margin-top: 4px;
+      font-style: italic;
+    }
+
+    /* ─── TABLE ─── */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 10px 0;
+      font-size: 9.5pt;
+    }
+    th {
+      background: #0f172a;
+      color: #f1f5f9;
+      padding: 6px 12px;
+      text-align: left;
+      font-size: 8.5pt;
+      letter-spacing: 0.5px;
+    }
+    td { padding: 6px 12px; border-bottom: 1px solid #e2e8f0; }
+    tr:nth-child(even) td { background: #f8fafc; }
+
+    /* ─── HIGHLIGHT BOX ─── */
+    .highlight {
+      background: #f8fafc;
+      border-left: 3px solid #0f172a;
+      padding: 9px 13px;
+      margin: 11px 0 3px;
+      font-size: 9.5pt;
+      border-radius: 0 3px 3px 0;
+      font-style: italic;
+      color: #334155;
+    }
+
+    /* ─── FOOTER ─── */
+    .footer {
+      padding: 14px 32px 18px;
+      background: #f8fafc;
+      border-top: 2px solid #0f172a;
+      font-size: 8pt;
+      color: #64748b;
+      line-height: 1.7;
+    }
+    .footer a { color: #1d4ed8; text-decoration: none; }
+    .footer strong { color: #0f172a; }
+
+    @media print {
+      body { max-width: none; }
+      .section { page-break-inside: avoid; }
+      .chart { page-break-inside: avoid; }
+    }
+  </style>
+<meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="okuma.css"><script defer src="ilerleme.js"></script></head>
+<body><div class="okuma-ilerlemesi" aria-hidden="true"></div>
+
+<nav class="return-nav" aria-label="Bülten gezintisi"><a href="../index.html"><span aria-hidden="true">←</span> Ana sayfaya dön</a></nav><!-- ════════════════ HEADER ════════════════ -->
+<div class="header">
+  <div class="header-row">
+    <div>
+      <h1>Haftalık Bülten</h1>
+      <div class="sayi">Sayı #2</div>
+    </div>
+    <div class="date">5 – 10 Ekim 2026</div>
+  </div>
+  <div class="tagline">
+    Fransa'da meclis basıldı, Husiler Aramco'yu ikinci kez vurdu, Palantir tüm zamanların en yüksek seviyesine ulaştı. İşte bu haftanın tablosu.
+  </div>
+</div>
+
+
+<!-- ════════════════ BÖLÜM 1: AVRUPA ════════════════ -->
+<div class="section" id="bolum-1">
+  <div class="section-title">🔴 Avrupa'da Çalkantı</div>
+
+  <p><strong>Fransa:</strong> 4 Ekim Pazar günü Paris'teki protesto dalgası boyut değiştirdi; kalabalık ulusal meclisi bastı. Cumhurbaşkanı Macron'un bu süreçte sığınağa nakledildiği doğrulandı. Geçen haftaki bültende Fransa–Almanya tahvil faiz farkının 2011 euro krizi seviyelerine tırmandığını ve Japon yatırım fonunun Fransız tahvillerini tamamen tasfiye ettiğini yazmıştım. O mali kriz bu hafta siyasi krizle birleşti ve sokağa taştı.</p>
+
+  <p>Protesto dalgası Hollanda'ya da sıçradı. Amsterdam'da yüzlerce kişi illegal göçmen politikalarını protesto eden eylem düzenledi.</p>
+
+  <p>Avrupa tahvil piyasasındaki sıkılaşma bu hafta döviz kuruna yansıdı: <strong>Euro, dolar karşısında 17 ayın en düşük seviyesine geriledi.</strong></p>
+
+  <div class="chart">
+    <img src="../gorseller/sayi-2-1.webp" alt="EUR/USD">
+    <div class="chart-caption">EUR/USD paritesi — Haftalık görünüm. Euro, 1.116 seviyelerine kadar geriledi. Tahvil piyasasındaki baskının kura yansıması.</div>
+  </div>
+
+  <p>Avrupa bu hafta otomobil cephesinde sert bir gerçeklikle daha yüzleşti. 2026'nın ilk 8 ayında dünyanın en çok satan 20 elektrikli otomobil modeli arasında <strong>Avrupa kökenli tek bir marka yer almıyor.</strong> Volkswagen geçen ay Almanya fabrikasını kapatma kararı almıştı; bu hafta ise İngiltere'den gelen veri Çinli üreticilerin ilk kez İngiliz rakiplerini geride bıraktığını gösterdi. Avrupalı düzenleyiciler Çin'e yönelik yeni bir vergilendirme sistemi üzerinde uzlaşmaya çalışıyor — gelişmeler yakından takip edilmeli.</p>
+
+  <div class="chart">
+    <img src="../gorseller/sayi-2-2.webp" alt="Top 20 EV 2026">
+    <div class="chart-caption">Ocak–Ağustos 2026: Dünyada en çok satan 20 elektrikli otomobil. Avrupa kökenli marka: sıfır. (Kaynak: CleanTechnica)</div>
+  </div>
+
+  <p><strong>OpenAI – AB regülasyonu:</strong> Avrupa Birliği, sınavlarda yapay zeka kullanımını tespit etmek amacıyla OpenAI'dan çıktılarına filigran (watermark) eklemesini talep etmişti. Bu hafta yayımlanan güncellemeyle Avrupalı kullanıcılar için özellik devreye girdi. Avrupalı gençlerin bu engeli ne kadar sürede aşacağını izlemek ayrı bir soru işareti.</p>
+</div>
+
+
+<!-- ════════════════ BÖLÜM 2: ORTA DOĞU ════════════════ -->
+<div class="section" id="bolum-2">
+  <div class="section-title">🛢️ Orta Doğu &amp; Enerji</div>
+
+  <p><strong>5 Ekim'de Husiler Aramco'yu ikinci kez vurdu.</strong> Bu sefer hem Riyad hem de Khurais tesisi balistik füze ve drone saldırısıyla hedef alındı. Saldırının ardından Brent 100 dolar seviyesini test etti. Geçen hafta üzerinde durduğum <strong>$BWET (Breakwave Tanker Shipping ETF)</strong> haftayı <strong>%10,8 primle</strong> kapattı ve Perşembe günü ilk kez <strong>1.000 dolar</strong> seviyesini gördü. Bu ETF, savaşın ekonomik etkilerini gözler önüne seren en belirleyici göstergelerden biri olmayı sürdürüyor.</p>
+
+  <p>Sahada ise Husiler harita değiştirdi: <strong>El-Safiya kavşağını ele geçirerek Taizz–Aden yolunu kesti</strong> ve Yemen'in üçüncü büyük şehri Taizz'i kuşatma altına aldı. Saldırının hemen ardından kimliği belirsiz bir C-130 kargo uçağı, transponderi kapalı olarak Tahran'daki Mehrabad Havalimanı'na indi. Kargo içeriği bilinmiyor.</p>
+
+  <div class="chart">
+    <img src="../gorseller/sayi-2-3.webp" alt="Strait of Hormuz">
+    <div class="chart-caption">Hürmüz Boğazı ham petrol ihracatı — Savaş öncesi seviyelerin %80'ine ulaşıldı. Ancak rafine ürünler hâlâ %50'de. (Kaynak: Vortexa / Bloomberg)</div>
+  </div>
+
+  <p>Grafik tabloyu net ortaya koyuyor: ABD ordusu Hürmüz Boğazı'nı kısmen yeniden açmayı başardı ve ham petrol ihracatı savaş öncesi seviyelerin %80'ine ulaştı. Ancak rafine ürün cephesi farklı bir hikâye anlatıyor: Benzin, dizel ve jet yakıtı sevkiyatları yalnızca <strong>%50 seviyesinde.</strong> İki nedeni var — rafine ürün taşımak ham petrolden daha pahalı ve Körfez'deki çatışmaların ilk evresinde hasar gören rafineriler henüz tam kapasiteye dönemedi.</p>
+
+  <p><strong>BAE</strong> bu hafta ham petrol üretimini <strong>%20 artırma</strong> kararı aldı. Kısa vadeli fiyat baskısını hafifletebilir; ancak rafine ürün kıtlığına tek başına çözüm değil.</p>
+
+  <p>Birkaç ay önce imzalanan Mekke savunma anlaşması Türkiye için <strong>sahaya çıkma vakti</strong> anlamına geldi. Türk yetkililer Middle East Eye'a, Husi saldırılarına karşı koymak amacıyla Türk birlikleri, uçaklar ve hava savunma sistemlerinin Suudi Arabistan'a doğru yola çıktığını bildirdi.</p>
+</div>
+
+
+<!-- ════════════════ BÖLÜM 3: RUSYA-UKRAYNA ════════════════ -->
+<div class="section" id="bolum-3">
+  <div class="section-title">🇺🇦 Rusya – Ukrayna &amp; Enerji Diplomasisi</div>
+
+  <p><strong>Karadeniz'de kanlı bir olay:</strong> Rusya açıklarında bir Türk kuru yük gemisi drone saldırısına uğradı; iki denizcinin hayatını kaybettiği doğrulandı. Karadeniz, sivil denizcilik için giderek daha tehlikeli bir hat haline geliyor.</p>
+
+  <p>Cuma gecesi Trump, Truth Social'dan sürpriz bir açıklama yaptı: Putin ile görüştüğünü ve <strong>Rusya'dan dizel ithal edileceğini</strong> duyurdu — 3 Kasım midterm seçimleri öncesinde yüksek yakıt fiyatlarından mutsuz olan seçmene açık bir mesaj. Ancak açıklamanın üzerinden yalnızca birkaç saat geçmişti ki <strong>Ukrayna insansız hava araçları Rusya'nın en büyük yakıt ihracat merkezlerinden birini vurdu.</strong> Tüm bu gelişmeler piyasalar kapandıktan sonra yaşandı. Pazartesi pre-market açılışında ilk fiyatlamalar görülecek.</p>
+</div>
+
+
+<!-- ════════════════ BÖLÜM 4: BİYOGÜVENLİK ════════════════ -->
+<div class="section" id="bolum-4">
+  <div class="section-title">🦠 Biyogüvenlik</div>
+
+  <p>3 Ekim'de Rusya'dan dikkat çekici bir açıklama geldi. <strong>Sibirya Biyogüvenlik Laboratuvarı'nda yaşanan ölüm Rus yetkililer tarafından resmi olarak onaylandı.</strong> Yetkililer küresel bir salgının önüne geçildiğini ve durumun izleme altına alındığını açıkladı. Bu laboratuvar uzun süredir şüpheyle takip edilen bir tesis; resmi açıklamanın ne kadar güvenilir olduğu şimdilik belirsiz. Gelişmeler yakından izlenecek.</p>
+</div>
+
+
+<!-- ════════════════ BÖLÜM 5: SEÇİM TAKVİMİ ════════════════ -->
+<div class="section" id="bolum-5">
+  <div class="section-title">🗳️ Seçim Takvimi</div>
+
+  <p><strong>Brezilya'da ön seçim sürprizle sonuçlandı.</strong> Anketler yanıldı: Trump destekçisi Flavio Bolsonaro, cumhurbaşkanı Lula'yı <strong>%2'lik farkla</strong> geride bıraktı. Seçimin ardından Brezilya Reali dolar karşısında yaklaşık <strong>%5 değer kazandı.</strong> Gözler 25 Ekim'deki ikinci turda.</p>
+
+  <p>Kasım ayı gerçek anlamda küresel bir seçim ayına dönüşüyor:</p>
+
+  <table>
+    <tr><th>Tarih</th><th>Seçim</th></tr>
+    <tr><td>27 Ekim</td><td>İsrail – Parlamento Seçimi</td></tr>
+    <tr><td>3 Kasım</td><td>ABD – Ara Seçimler (Kongre)</td></tr>
+    <tr><td>7 Kasım</td><td>Yeni Zelanda – Genel Seçim</td></tr>
+    <tr><td>26 Kasım</td><td>İspanya – Erken Genel Seçim</td></tr>
+    <tr><td>28 Kasım</td><td>Filistin – Parlamento Seçimi</td></tr>
+  </table>
+</div>
+
+
+<!-- ════════════════ BÖLÜM 6: SAVUNMA & YATIRIM ════════════════ -->
+<div class="section" id="bolum-6">
+  <div class="section-title">📊 Savunma &amp; Yatırım</div>
+
+  <p>7 Ekim'de Trump, Anduril ile denizaltı tersanesi inşası için <strong>6,6 milyar dolarlık</strong> bir anlaşma imzaladı. Ancak bu haftanın gerçek hikâyesi Palantir'de yazıldı.</p>
+
+  <p><strong>Palantir haftayı %5,17 primle tüm zamanların en yüksek seviyesinde (ATH) kapattı; piyasa değeri 502 milyar doları aştı.</strong> Anduril ile Palantir bu bağlamda birlikte anılmayı hak ediyor: Her iki şirketin de kurucu ortağı <strong>Peter Thiel.</strong> Thiel, Silikon Vadisi'nin en az konuşulan ama en etkili isimleri arasında; savunma teknolojisi ve yapay zeka kesişiminde bu ağın ağırlığı giderek büyüyor.</p>
+
+  <div class="chart">
+    <img src="../gorseller/sayi-2-4.webp" alt="PLTR vs ASELS">
+    <div class="chart-caption">Palantir ($PLTR) vs. Aselsan ($ASELS) piyasa değeri karşılaştırması — 2005–2026. PLTR: 453,57 milyar \$ / ASELS: 32,46 milyar \$ → ~14x fark. (Kaynak: companiesmarketcap.com)</div>
+  </div>
+
+  <p>Grafiğe bakınca çarpıcı bir tablo ortaya çıkıyor: 2003 yılında kurulan Palantir, 1975 yılında kurulan ve hepimizin yakından tanıdığı Aselsan'ın yaklaşık <strong>14 katı</strong> piyasa değerine sahip. Halka açıklık oranlarındaki fark bu tablonun bir kısmını açıklar; ama 14 katlık uçurumun tamamını değil. Yapay zeka destekli savunma harcamalarının piyasa tarafından nasıl fiyatlandığının en net fotoğrafı bu.</p>
+
+  <div class="highlight">
+    Bloomberg Cumartesi günü dikkat çekici bir başlık attı: <em>"AI, kokain ticaretinden daha büyük olabilecek bir dolandırıcılık ekonomisini güçlendiriyor."</em> Pazar okuması olarak öneriyorum — erişim linki ek bölümünde.
+  </div>
+</div>
+
+
+<!-- ════════════════ BÖLÜM 7: TEKNOLOJİ & BİLİM ════════════════ -->
+<div class="section" id="bolum-7">
+  <div class="section-title">💡 Teknoloji &amp; Bilim</div>
+
+  <p><strong>2026 Nobel Tıp Ödülü</strong> optogenetiğin öncülerine verildi: Karl Deisseroth, Peter Hegemann ve Georg Nagel. Optogenetik, beyindeki belirli sinir hücrelerini ışık kullanarak açıp kapatmayı mümkün kılıyor. Bu teknoloji hafıza, hareket, korku ve davranış mekanizmalarını araştırmak için güçlü bir araç sunarken Parkinson gibi nörolojik hastalıklar için yeni tedavilerin kapısını aralıyor.</p>
+
+  <p><strong>Yarı iletken cephesinde:</strong> Teorik düzeyde çalışan yeni bir materyal keşfedildi. Keşif sürecinde 90'dan fazla Claude Opus 5.5 yapay zeka ajanının görev aldığı bildirildi. İnsansız bir araştırma sürecinin bilimsel keşifle sonuçlanması önemli bir emsal — gelişmeler ilerleyen günlerde netleşecek.</p>
+
+  <p><strong>Yapay zeka fanusu:</strong> Milyarlarca dolarlık yatırım, konferanslar ve IPO gündeminin gölgesinde gerçek tüketici benimsemesi henüz neredeyse sıfır. Aktif olarak yapay zeka ve ajan kullanan biri olarak bu veri beni şaşırttı. Çevremdeki insanlara sorduğumda "agent" kavramının büyük çoğunluğuna yabancı olduğunu gördüm.</p>
+
+  <div class="chart">
+    <img src="../gorseller/sayi-2-5.webp" alt="AI Household Subscriptions">
+    <div class="chart-caption">ABD hanelerinin ücretli YZ abonelik oranı — Nisan 2026 itibarıyla yalnızca %2,2. Grafik artışı gösterse de mutlak sayı hâlâ marjinal. (Kaynak: PNC Research / A16Z Growth)</div>
+  </div>
+
+  <p>Bu veriden şunu anlıyoruz: YZ firmalarının kârlılığı hâlâ düşük, kitlesel benimseme erken aşamada. Bu hem büyük bir fırsat penceresine hem de bu firmaların bilançolarına yansıyan sert bir gerçeğe işaret ediyor.</p>
+</div>
+
+
+<!-- ════════════════ BÖLÜM 8: OYUN ════════════════ -->
+<div class="section" id="bolum-8">
+  <div class="section-title">🎮 Oyun Dünyası</div>
+  <p>GTA6 beklentisi sürerken PlayStation cephesinden beklenmedik bir haber geldi: <strong>PS4 kırıldı.</strong> Ücretsiz oyun mağazası GitHub'da yayımlandı; yayıncının Türk olduğu ortaya çıktı.</p>
+</div>
+
+
+<!-- ════════════════ FOOTER ════════════════ -->
+<div class="footer">
+  <strong>📎 Pazar Okuması</strong><br>
+  Bloomberg: <em>AI's Supercharging a Scam Economy Bigger Than the Cocaine Trade</em><br>
+  <a href="https://icy-calliandra-7ff.notion.site/AI-s-Supercharging-a-Scam-Economy-Bigger-Than-the-Cocaine-Trade-3f533a22f63580c292f2d864657e6936">→ Notion üzerinden ücretsiz oku</a>
+  <br><br>
+  <em>Not: Bloomberg'in yıllık üyeliği 18.000 TL. Paywall aşmayı önermiyorum; ama linkteki ücretsiz versiyona bakmanızı tavsiye ederim.</em>
+  <br><br>
+  Bu bülten her pazar gönderilmektedir  ·  Sayı #2  ·  10 Ekim 2026
+</div>
+
+<nav class="return-nav" aria-label="Bülten gezintisi"><a href="../index.html"><span aria-hidden="true">←</span> Ana sayfaya dön</a></nav></body>
+</html>

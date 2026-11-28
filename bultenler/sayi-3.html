@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Haftalık Bülten | 11–17 Ekim 2026</title>
+  <style>
+    @page { size: A4; margin: 16mm 18mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Georgia', 'Times New Roman', serif;
+      font-size: 10pt;
+      line-height: 1.78;
+      color: #1a1a1a;
+      background: #ffffff;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    /* ─── HEADER ─── */
+    .header {
+      background: #0f172a;
+      color: white;
+      padding: 26px 32px 20px;
+    }
+    .header-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+    }
+    .header h1 {
+      font-size: 19pt;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      color: #f1f5f9;
+    }
+    .header .byline {
+      font-size: 8.5pt;
+      color: #94a3b8;
+      margin-top: 4px;
+      letter-spacing: 0.5px;
+    }
+    .header .date {
+      font-size: 9pt;
+      color: #94a3b8;
+      text-align: right;
+      letter-spacing: 0.5px;
+    }
+    .header .sayi {
+      font-size: 7.5pt;
+      color: #64748b;
+      text-align: right;
+      margin-top: 3px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+    .header .tagline {
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid #1e3a5f;
+      font-size: 9.5pt;
+      color: #cbd5e1;
+      font-style: italic;
+      line-height: 1.65;
+    }
+
+    /* ─── SECTION ─── */
+    .section {
+      padding: 18px 32px 14px;
+      border-bottom: 1px solid #e2e8f0;
+    }
+    .section:last-of-type { border-bottom: none; }
+
+    .section-title {
+      font-size: 9.5pt;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #0f172a;
+      border-bottom: 2px solid #0f172a;
+      padding-bottom: 5px;
+      margin-bottom: 13px;
+    }
+
+    p { margin-bottom: 9px; text-align: justify; }
+    p:last-child { margin-bottom: 0; }
+    strong { color: #0f172a; }
+
+    /* ─── CHART ─── */
+    .chart {
+      margin: 13px 0 10px;
+      text-align: center;
+      page-break-inside: avoid;
+    }
+    .chart img {
+      max-width: 100%;
+      max-height: 250px;
+      object-fit: contain;
+      border: 1px solid #e2e8f0;
+      border-radius: 3px;
+    }
+    .chart img.tall {
+      max-height: 320px;
+    }
+    .chart-caption {
+      font-size: 7.5pt;
+      color: #64748b;
+      margin-top: 4px;
+      font-style: italic;
+    }
+
+    /* ─── TABLE ─── */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 10px 0;
+      font-size: 9.5pt;
+    }
+    th {
+      background: #0f172a;
+      color: #f1f5f9;
+      padding: 6px 12px;
+      text-align: left;
+      font-size: 8.5pt;
+      letter-spacing: 0.5px;
+    }
+    td { padding: 6px 12px; border-bottom: 1px solid #e2e8f0; }
+    tr:nth-child(even) td { background: #f8fafc; }
+
+    /* ─── HIGHLIGHT BOX ─── */
+    .highlight {
+      background: #f8fafc;
+      border-left: 3px solid #0f172a;
+      padding: 9px 13px;
+      margin: 11px 0 3px;
+      font-size: 9.5pt;
+      border-radius: 0 3px 3px 0;
+      font-style: italic;
+      color: #334155;
+    }
+
+    /* ─── ALERT BOX ─── */
+    .alert {
+      background: #fff7ed;
+      border-left: 3px solid #ea580c;
+      padding: 9px 13px;
+      margin: 11px 0 3px;
+      font-size: 9.5pt;
+      border-radius: 0 3px 3px 0;
+      color: #7c2d12;
+    }
+
+    /* ─── FOOTER ─── */
+    .footer {
+      padding: 14px 32px 18px;
+      background: #f8fafc;
+      border-top: 2px solid #0f172a;
+      font-size: 8pt;
+      color: #64748b;
+      line-height: 1.7;
+    }
+    .footer a { color: #1d4ed8; text-decoration: none; }
+    .footer strong { color: #0f172a; }
+
+    @media print {
+      body { max-width: none; }
+      .section { page-break-inside: avoid; }
+      .chart { page-break-inside: avoid; }
+    }
+  </style>
+<meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="okuma.css"><script defer src="ilerleme.js"></script></head>
+<body><div class="okuma-ilerlemesi" aria-hidden="true"></div>
+
+<nav class="return-nav" aria-label="Bülten gezintisi"><a href="../index.html"><span aria-hidden="true">←</span> Ana sayfaya dön</a></nav><!-- ════════════════ HEADER ════════════════ -->
+<div class="header">
+  <div class="header-row">
+    <div>
+      <h1>Haftalık Bülten</h1>
+      <div class="byline">Eren Eskicioğlu tarafından</div>
+    </div>
+    <div>
+      <div class="date">11 – 17 Ekim 2026</div>
+      <div class="sayi">Sayı #3</div>
+    </div>
+  </div>
+  <div class="tagline">
+    Husiler havalimanını vurdu, Ukrayna Rusya'nın veri merkezlerini çökertirken Ledger cüzdanları soyguna uğradı. Türkiye ise aynı anda TCMB, MSCI ve TERA cephelerinde yangın söndürmeye çalışıyor. İşte bu haftanın tablosu.
+  </div>
+</div>
+
+
+<!-- ════════════════ BÖLÜM 1: ORTA DOĞU & ENERJİ ════════════════ -->
+<div class="section" id="bolum-1">
+  <div class="section-title">🛢️ Orta Doğu &amp; Enerji</div>
+
+  <p><strong>11 Ekim Pazar günü Husiler, Dammam'daki Kral Fahd Uluslararası Havalimanı'nı vurdu.</strong> Rafineri ve enerji altyapısından sonra sivil havacılık altyapısını hedef almak, tırmanmanın yeni bir evresine işaret ediyor. Husiler bu hamleyle bölgede var olan her türlü "kırmızı çizgi" algısını yeniden çizmeye devam ediyor.</p>
+
+  <p>Öte yandan Hürmüz Boğazı'ndaki taşımacılık aksaklıkları bu hafta Güneydoğu Asya'ya sıçradı. <strong>Endonezya'da yakıt kıtlığı baş gösterdi</strong>; vatandaşlar benzin istasyonlarında uzun kuyruklar oluşturdu. Körfez'deki çatışmanın ekonomik dalgaları artık bölgeden binlerce kilometre ötede hissedilmeye başlandı.</p>
+</div>
+
+
+<!-- ════════════════ BÖLÜM 2: SİBER SAVAŞ & KRİTİK ALTYAPI ════════════════ -->
+<div class="section" id="bolum-2">
+  <div class="section-title">💻 Siber Savaş &amp; Kritik Altyapı</div>
+
+  <p>Bu hafta dijital altyapı savaş alanı haline geldi. <strong>11 Ekim akşamı Ukrayna, Rusya'nın Yandex veri merkezini vurdu.</strong> Saldırı 3 gün boyunca geniş çaplı erişim sorunlarına yol açtı. Bu saldırı, daha önce Husiler'in Suudi Arabistan'daki AWS (Amazon Web Services) merkezini hedef almasıyla birlikte değerlendirilince net bir örüntü ortaya çıkıyor: <strong>Yeni nesil savaşta kilit hedef artık cephe hatları değil, veri merkezleri.</strong> Enerji hatlarından sonra dijital altyapı da sistemik bir saldırı noktasına dönüşmüş durumda.</p>
+
+  <p>Rusya ise aynı hafta <strong>Kharkiv'deki CHP-5 termik santralini vurdu.</strong> Saldırının ardından Kyiv'de geniş çaplı elektrik kesintisi ve su temini sorunları yaşandı. Ukrayna veri merkezini hedef alırken Rusya enerji altyapısını — sivil yaşamın can damarını — hedef almaya devam ediyor.</p>
+
+  <p>14 Ekim Çarşamba: Ukrayna, Trump'ın açık uyarısına rağmen <strong>Belgrad Oblastı'ndaki Valuyki'deki petrol deposunu</strong> vurdu. Sahada Trump baskısı, karar mekanizmaları üzerinde sınırlı bir etki yaratıyor.</p>
+</div>
+
+
+<!-- ════════════════ BÖLÜM 3: TÜRKİYE ════════════════ -->
+<div class="section" id="bolum-3">
+  <div class="section-title">🇹🇷 Türkiye</div>
+
+  <p>Bu hafta Türkiye için birden fazla cephede eş zamanlı yangın söndürme operasyonu gerekti.</p>
+
+  <p><strong>TCMB &amp; TL:</strong> 13 Ekim'de TCMB Başkanı Fatih Karahan, Hong Kong'daki kapalı kapılar ardında gerçekleşen yatırımcı toplantısında kritik bir açıklama yaptı. Kaynaklara göre Karahan, uzun vadede daha sert bir devalüasyonu önlemek amacıyla TL'nin <strong>kontrollü ve bilinçli biçimde daha hızlı değer kaybetmesine izin verildiğini</strong> ifade etti. Ayrıca ekonomik faaliyetin zayıflaması sayesinde kur geçişkenliğinin azaldığını belirtti. Bloomberg bu gelişmeyi manşete taşıdı — erişim linki ek bölümünde.</p>
+
+  <p><strong>Ekonomik Veri:</strong> 12 Ekim'de açıklanan sanayi üretimi ve perakende satış verileri içler acısıydı.</p>
+
+  <div class="chart">
+    <img src="../gorseller/sayi-3-1.webp" alt="Sanayi Üretimi ve Perakende Satışlar">
+    <div class="chart-caption">Sanayi Üretimi vs. Perakende Satış Hacim Endeksi — 2014–2026. 2022'den bu yana iki seri arasındaki makas açılmaya devam ediyor. (Kaynak: MacroHub)</div>
+  </div>
+
+  <p>Grafik, 2022'den bu yana süregelen kırılmanın önünün alınamadığını net biçimde ortaya koyuyor. Perakende satışlar yapay olarak şişerken sanayi üretimi yatayda seyrediyor. Tüketim borçla finanse ediliyor; üretim tabanında gerçek büyüme ise yok.</p>
+
+  <p><strong>MSCI Türkiye Dondurması:</strong> 16 Ekim'de MSCI, Türk hisse senetleri için tüm endeks değişikliklerini dondurduğunu açıkladı.</p>
+
+  <div class="chart">
+    <img src="../gorseller/sayi-3-2.webp" alt="MSCI Turkey Freeze" class="tall">
+    <div class="chart-caption">MSCI resmi duyurusu — 15 Ekim 2026. Türk endekslerine donma kararı gerekçesi: koordineli alım-satım davranışları ve serbest dolaşım güvenilirliği sorunları.</div>
+  </div>
+
+  <p>MSCI gerekçesi olarak koordineli alım-satım davranışlarına ilişkin kurumsal yatırımcı kaygılarını ve serbest dolaşım güvenilirliği sorunlarını gösterdi. <strong>Haziran 2027'ye kadar yeterli şeffaflık adımları atılmazsa Türkiye'nin EM statüsünden Frontier veya Standalone statüsüne düşürülmesi</strong> gündeme gelebilir. Bu senaryonun anlamı basit: Yabancı kurumsal yatırım fonları Türk varlıklarını portföyden çıkarmak zorunda kalır. Sayın bakanımızın şimdiden ülke ülke gezmeye başlaması bu nedenle şaşırtıcı değil.</p>
+
+  <p><strong>TERA Skandalı:</strong> Son haftaya kadar TERA, Takasbank'a teminat gösterip piyasadan devasa ölçekte likidite çekmeye devam etmiş. Bu likidite imkânı sayesinde içerideki büyük aktörler, alıcısız piyasada ellerindeki varlıkları tasfiye ederek zararsız çıkış yapmış. TBMM sorgu tutanakları tablonun boyutunu gözler önüne seriyor:</p>
+
+  <div class="chart">
+    <img src="../gorseller/sayi-3-3.webp" alt="TERA Takasbank Sorgu Tutanağı" class="tall">
+    <div class="chart-caption">TBMM sorgu tutanağı — Takasbank Genel Müdürü Yunus Arıncı ve milletvekilleri arasındaki diyalog. 21 milyar lira teminat, 9 milyar lira risk.</div>
+  </div>
+
+  <p><strong>Azerbaycan CICA Zirvesi:</strong> Türkiye-Azerbaycan ilişkilerinde dikkat çekici bir kırılma. İsrail Cumhurbaşkanı, Azerbaycan hükümetine ait uçakla önceden haber verilmeksizin Türkiye hava sahasından geçerek zirveye katıldı. Cumhurbaşkanı adına zirveye katılan Dışişleri Bakanı Hakan Fidan ise Azerbaycan tarafından Spor Bakanı ile karşılandı. Son dönemde yaşanan başörtüsü gerilimi ve Aliyev'in "iç işlerimize karışmayın" çıkışıyla birleşince bu protokol küçümsemesi, ilişkilerdeki soğumayı sembolik biçimde yansıtıyor.</p>
+
+  <p><strong>AB "Made in Europe" yasası</strong> şekillenmeye devam ediyor ve gidişat Türkiye aleyhine görünüyor — ilerleyen haftalarda daha ayrıntılı aktaracağım.</p>
+</div>
+
+
+<!-- ════════════════ BÖLÜM 4: KRİPTO ════════════════ -->
+<div class="section" id="bolum-4">
+  <div class="section-title">🔐 Kripto</div>
+
+  <p>Bu hafta kripto dünyasında dört farklı cepheden önemli gelişmeler yaşandı.</p>
+
+  <p><strong>Arjantin:</strong> Milei'nin ikinci döneminde bankalara kripto hizmetleri sunma izni verilmesi tartışılıyor. Bu tür bir entegrasyonun ilk öncüsü El Salvador olmuştu — aradan geçen zaman düşünüldüğünde işe yarayıp yaramadığı tartışmalı; özellikle son dönemdeki yüksek volatilite bağlamında.</p>
+
+  <p><strong>Çin / Hong Kong:</strong> Çin, Hong Kong'u kripto entegrasyonu için öncü ülke haline getirdi. Batı ile yaşanan teknoloji ve finans ayrışmasının derinleştiği bu süreçte dikkat çekici bir hamle.</p>
+
+  <p><strong>Güney Kore:</strong> Bir banka ilk kez Bitcoin teminatıyla kredi verdi. Kripto varlıklarının geleneksel finans sistemine entegrasyonunda önemli bir ilk.</p>
+
+  <p>Ve haftanın en çarpıcı kripto haberi:</p>
+
+  <div class="alert">
+    <strong>Ledger Arz Zinciri Soyunu —</strong> Donanım cüzdanı üreticisi Ledger kısa süre önce el değiştirdi. Yeni firma, yeni satılan cüzdanlara <strong>anten ve LTE modülü</strong> yerleştirdi; kullanıcıların passkey bilgileri toplandı ve aynı anda tüm cüzdanlardan kripto transferi gerçekleştirildi. Tahmin edilen zarar: yaklaşık <strong>90 milyon dolar.</strong>
+  </div>
+
+  <div class="chart">
+    <img src="../gorseller/sayi-3-4.webp" alt="Ledger Anten ve LTE Modülü">
+    <div class="chart-caption">Ledger donanım cüzdanının içi — görülmemesi gereken anten kabloları ve LTE modülü açıkça görülebiliyor. Arz zinciri saldırısının fiziksel kanıtı.</div>
+  </div>
+
+  <p>Bu, İsrail'in saatlerin içine bomba yerleştirme operasyonundan bu yana gerçekleşen en kapsamlı arz zinciri saldırısı olarak tarihe geçebilir. Mesaj açık: <strong>Kripto varlıklarınızı güvende tuttuğunuzu sandığınız cihaz, en büyük saldırı yüzeyi olabilir.</strong></p>
+</div>
+
+
+<!-- ════════════════ BÖLÜM 5: YAPAY ZEKA & PİYASALAR ════════════════ -->
+<div class="section" id="bolum-5">
+  <div class="section-title">📊 Yapay Zeka &amp; Piyasalar</div>
+
+  <div class="chart">
+    <img src="../gorseller/sayi-3-5.webp" alt="AI Stocks S&amp;P 500 Contribution">
+    <div class="chart-caption">42 YZ hissesinin S&amp;P 500'e katkısı — 2024 başından bu yana fiyat getirisinde %67, kazanç büyümesinde %58, CapEx/Ar-Ge büyümesinde %81. (Kaynak: Bloomberg, JPMorgan / Kobeissi Letter)</div>
+  </div>
+
+  <p>Grafik "AI balonu" tartışmalarına güçlü bir veri sağlıyor: 2024 başından bu yana 42 yapay zeka hissesinden oluşan sepet, S&amp;P 500 fiyat getirilerinin <strong>%67'sini</strong> tek başına oluşturdu. Kazanç büyümesinde %58, Ar-Ge ve sermaye harcamalarında ise %81. Harcama gerçek, büyüme var — ama piyasa değerlemesi harcamaların çok ötesinde seyrediyor.</p>
+
+  <p>Bu gidişata Anthropic'in beklenen halka arzını da ekleyin: <strong>2 trilyon dolar</strong> değerlemeyle IPO hazırlığında. Dijital ekonominin giderek daha az sayıda aktörün elinde yoğunlaştığı "technofeodalizm" tartışmaları, bu tabloda somut bir zemin buluyor.</p>
+
+  <p><strong>DeepSeek durdurulamıyor:</strong> DeepSeek-V4.1-Flash-1017, yeni benchmark performansı ve düşen cost-per-token oranlarıyla bu hafta da gündemdeki yerini korudu. Batı'nın "Çin YZ'yi yetiştiremiyor" tezi her geçen hafta biraz daha çürüyor.</p>
+</div>
+
+
+<!-- ════════════════ BÖLÜM 6: DÜNYADAN ════════════════ -->
+<div class="section" id="bolum-6">
+  <div class="section-title">🌍 Dünyadan</div>
+
+  <p><strong>Bank of America davası sonuçlandı:</strong> 5 milyar dolarlık kara para aklama suçlamasıyla yargılanan banka, <strong>1,2 milyar dolar</strong> cezaya çarptırıldı. Kararın ardından hisse senetleri tek seansta <strong>%10 değer kaybetti.</strong></p>
+
+  <p><strong>Brezilya:</strong> Maaşlar değiştirilmeden haftalık çalışma süresi 40 saate indirildi. Küresel çalışma dünyasında dikkat çeken bir ilk — üretkenlik tartışmalarını yeniden alevlendirecek.</p>
+</div>
+
+
+<!-- ════════════════ BÖLÜM 7: KAPANIŞ — TESLA ════════════════ -->
+<div class="section" id="bolum-7">
+  <div class="section-title">🚗 Kapanış — Tesla Roadster</div>
+
+  <p>16 Ekim Cuma sabahı Türkiye saatiyle 05.00'te Tesla yeni Roadster'ı dünyaya tanıttı. Gösteri gerçekten etkileyiciydi: <strong>4 tona kadar yere basınç uygulayan hava tüpleri</strong> ve roketlerde kullanılan <strong>nitrojen püskürtme motorları</strong> sahneye taşındı.</p>
+
+  <p>Ancak realist bir bakış açısıyla: İkinci nesil Roadster'ların seri üretime ne zaman geçeceği hâlâ belirsiz. Elon Musk'ın sahada değil, tanıtımda iyilik yaptığını unutmamak gerek.</p>
+</div>
+
+
+<!-- ════════════════ FOOTER ════════════════ -->
+<div class="footer">
+  <strong>📎 Pazar Okuması</strong><br>
+  Bloomberg: <em>Turkey Lets Lira Fall Quicker to Avoid Future Devaluation Risk</em><br>
+  <a href="https://icy-calliandra-7ff.notion.site/Turkey-Lets-Lira-Fall-Quicker-to-Avoid-Future-Devaluation-Risk-3fc33a22f635800485f1c2b0c8d8f70a">→ Notion üzerinden ücretsiz oku</a>
+  <br><br>
+  <em>Bu bülten her pazar gönderilmektedir.</em>  ·  <strong>Eren Eskicioğlu</strong>  ·  Sayı #3  ·  18 Ekim 2026
+</div>
+
+<nav class="return-nav" aria-label="Bülten gezintisi"><a href="../index.html"><span aria-hidden="true">←</span> Ana sayfaya dön</a></nav></body>
+</html>
