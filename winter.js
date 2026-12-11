@@ -235,7 +235,8 @@
     anim.onfinish=anim.oncancel=()=>{el.remove();falling--};
   }
   function sweep(e){
-    if(reduced.matches||e.pointerType==='touch')return;
+    if(reduced.matches)return;
+    const radius=e.pointerType==='touch'?24:12;
     const b=canvas.getBoundingClientRect(), x=e.clientX-b.left,y=e.clientY-b.top;
     const old=previous;previous={x,y,t:e.timeStamp};
     if(!old||e.timeStamp-old.t>160)return;
@@ -245,13 +246,13 @@
 
     for(const f of flakes)if(Math.hypot(f.x-x,f.y-y)<48)f.v+=dx*1.8;
     for(const a of [...ledges,floor]){
-      const lo=Math.max(0,Math.floor(Math.min(old.x,x)-a.x-12));
-      const hi=Math.min(a.n-1,Math.ceil(Math.max(old.x,x)-a.x+12));
+      const lo=Math.max(0,Math.floor(Math.min(old.x,x)-a.x-radius));
+      const hi=Math.min(a.n-1,Math.ceil(Math.max(old.x,x)-a.x+radius));
       for(let i=lo;i<=hi;i++){
         const u=Math.min(1,Math.max(0,(a.x+i-old.x)/dx));
         const dist=Math.hypot(a.x+i-old.x-u*dx,a.y-a.depth[i]*.5-old.y-u*(y-old.y));
-        if(dist>=12||!a.depth[i])continue;
-        const amount=a.depth[i]*Math.min(1,(12-dist)*.17);
+        if(dist>=radius||!a.depth[i])continue;
+        const amount=a.depth[i]*Math.min(1,(radius-dist)*.17);
         a.depth[i]-=amount;
         if(rnd()<amount*.22 && loose.length<340){
           const grain={x:a.x+i,y:a.y-a.depth[i]-rnd()*amount,vx:speed*(.24+rnd()*.54),vy:-12-rnd()*52,r:.55+rnd()*Math.min(2,amount*.42)};
@@ -261,8 +262,31 @@
       }
     }
   }
-  bar.addEventListener('pointermove',sweep,{passive:true});
-  bar.addEventListener('pointerleave',()=>previous=null);
+  let finger=null,blockClick=false;
+  bar.addEventListener('pointerdown',e=>{
+    blockClick=false;
+    if(e.pointerType!=='touch'||!e.isPrimary||reduced.matches){finger=null;previous=null;return}
+    finger={id:e.pointerId,x:e.clientX,y:e.clientY,mode:0};
+    previous=null;sweep(e);
+  },{passive:true});
+  bar.addEventListener('pointermove',e=>{
+    if(e.pointerType!=='touch'){sweep(e);return}
+    if(!finger||finger.id!==e.pointerId)return;
+    if(!finger.mode){
+      const dx=Math.abs(e.clientX-finger.x),dy=Math.abs(e.clientY-finger.y);
+      if(Math.max(dx,dy)<7)return;
+      finger.mode=dx>dy*1.15?1:-1;
+    }
+    if(finger.mode===1){blockClick=true;sweep(e)}
+  },{passive:true});
+  function finish(e){if(finger?.id===e.pointerId){finger=null;previous=null}}
+  bar.addEventListener('pointerup',finish,{passive:true});
+  bar.addEventListener('pointercancel',finish,{passive:true});
+  bar.addEventListener('pointerleave',()=>{if(!finger)previous=null});
+  bar.addEventListener('click',e=>{
+    if(blockClick&&e.detail){e.preventDefault();e.stopImmediatePropagation()}
+    blockClick=false;
+  },true);
   function draw(dt){
     clock+=dt;c.clearRect(0,0,w,h);ornaments();sleigh();
     c.save();c.beginPath();c.rect(0,0,w,h);

@@ -14,3 +14,5 @@ header.winter { position:relative; isolation:isolate }
   .winter .social-profiles {grid-area:2/1;justify-self:start;border:0;padding:0;margin:0}
   .winter .button {grid-area:2/2;justify-self:end}
 }
+
+header.winter{touch-action:pan-y pinch-zoom}
