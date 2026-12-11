@@ -10,6 +10,7 @@
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const rnd = Math.random, tau = Math.PI*2;
   let w,h,ledges,blocked,flakes,loose,scene,clock=0,previous,frame,last=0,visible=true;
+  let floor, falling=0;
   function box(selector) {
     const b=bar.querySelector(selector).getBoundingClientRect(), a=canvas.getBoundingClientRect();
     return {x:b.left-a.left,y:b.top-a.top,r:b.right-a.left,b:b.bottom-a.top};
@@ -33,6 +34,9 @@
       const cap=Array.from({length:n},(_,i)=>Math.min(a.y-2,7.4+1.1*Math.sin(i*.12+seed)+.65*Math.cos(i*.31)+.4*Math.sin(i*.49+seed))*Math.min(1,Math.sqrt(Math.min(i+1,n-i)/7)));
       return {...a,n,cap,depth:cap.map(v=>reduced.matches?v:0)};
     });
+    const rim=Math.min(w*.03,32),n=Math.max(2,Math.floor(w-2*rim));
+    const cap=Array.from({length:n},(_,i)=>4.6+1.4*Math.sin(i*.047)+.8*Math.cos(i*.105));
+    floor={x:rim,r:rim+n,y:h-.6,b:h,n,cap,depth:cap.map(v=>reduced.matches?v:0)};
     loose=[];previous=null;
     flakes=Array.from({length:Math.ceil(w*h/670)},()=>{
       const z=rnd();
@@ -203,7 +207,7 @@
   function deposit(a,i,r){
     for(let j=Math.max(0,i-7);j<=Math.min(a.n-1,i+7);j++){
       const u=(j-i)/7;
-      a.depth[j]=Math.min(a.cap[j],a.depth[j]+r*1.35*(1-u*u)**2);
+      a.depth[j]=Math.max(a.depth[j],Math.min(a.cap[j],a.depth[j]+r*1.35*(1-u*u)**2));
     }
   }
   function ridge(a){
@@ -214,6 +218,22 @@
     for(let i=a.n-1;i>=0;i--)c.lineTo(a.x+i,a.y+Math.min(1,a.depth[i])*(1.4+.55*Math.sin(i*.33)));
     c.closePath();c.fill();
   }
+  function shed(x,y,vx,vy,r){
+    if(falling>=96)return;
+    const el=document.createElement('i');
+    el.className='winter-spill';el.setAttribute('aria-hidden','true');
+    el.style.left=(x-r)+'px';el.style.top=(y-r)+'px';
+    el.style.width=el.style.height=(2*r)+'px';bar.append(el);falling++;
+    // Match the toolbar grains: lateral drag and gravity, including below the header.
+    const duration=.44+rnd()*.12;
+    const frames=Array.from({length:9},(_,i)=>{
+      const t=duration*i/8;
+      const dx=Math.max(-x+r,Math.min(w-x-r,vx*(1-Math.exp(-1.45*t))/1.45));
+      return {transform:'translate('+dx+'px,'+(vy*t+220*t*t)+'px)',opacity:Math.min(1,(8-i)/3)};
+    });
+    const anim=el.animate(frames,{duration:duration*1000});
+    anim.onfinish=anim.oncancel=()=>{el.remove();falling--};
+  }
   function sweep(e){
     if(reduced.matches||e.pointerType==='touch')return;
     const b=canvas.getBoundingClientRect(), x=e.clientX-b.left,y=e.clientY-b.top;
@@ -222,16 +242,22 @@
     const dx=x-old.x;
     if(Math.abs(dx)<.2)return;
     const speed=Math.sign(dx)*Math.min(320,Math.abs(dx)*1000/Math.max(8,e.timeStamp-old.t));
+
     for(const f of flakes)if(Math.hypot(f.x-x,f.y-y)<48)f.v+=dx*1.8;
-    for(const a of ledges){
-      for(let i=0;i<a.n;i++){
+    for(const a of [...ledges,floor]){
+      const lo=Math.max(0,Math.floor(Math.min(old.x,x)-a.x-12));
+      const hi=Math.min(a.n-1,Math.ceil(Math.max(old.x,x)-a.x+12));
+      for(let i=lo;i<=hi;i++){
         const u=Math.min(1,Math.max(0,(a.x+i-old.x)/dx));
         const dist=Math.hypot(a.x+i-old.x-u*dx,a.y-a.depth[i]*.5-old.y-u*(y-old.y));
         if(dist>=12||!a.depth[i])continue;
         const amount=a.depth[i]*Math.min(1,(12-dist)*.17);
         a.depth[i]-=amount;
-        if(rnd()<amount*.22 && loose.length<340)
-          loose.push({x:a.x+i,y:a.y-a.depth[i]-rnd()*amount,vx:speed*(.24+rnd()*.54),vy:-12-rnd()*52,r:.55+rnd()*Math.min(2,amount*.42)});
+        if(rnd()<amount*.22 && loose.length<340){
+          const grain={x:a.x+i,y:a.y-a.depth[i]-rnd()*amount,vx:speed*(.24+rnd()*.54),vy:-12-rnd()*52,r:.55+rnd()*Math.min(2,amount*.42)};
+          if(a===floor)shed(grain.x,grain.y,grain.vx,grain.vy,grain.r);
+          else loose.push(grain);
+        }
       }
     }
   }
@@ -255,13 +281,17 @@
           deposit(a,i,f.r);f.y=h+5;break;
         }
       }
+      const fi=Math.floor(f.x-floor.x);
+      if(dt>0&&f.y<=h+2&&fi>=0&&fi<floor.n&&f.y+f.r>=floor.y-floor.depth[fi]){
+        deposit(floor,fi,f.r*.75);f.y=h+5;
+      }
       if(f.y>h+2){f.x=rnd()*w;f.y=-2;continue}
       if(ledges.some(a=>f.x>=a.x&&f.x<=a.r&&f.y>=a.y&&f.y<a.b))continue;
       c.globalAlpha=.28+.36*f.r;
       dot(f.x,f.y,f.r,'#eaf6ff');
     }
     c.globalAlpha=1;
-    for(const a of ledges)ridge(a);
+    ridge(floor);for(const a of ledges)ridge(a);
     loose=loose.filter(p=>{
       p.vy+=440*dt;p.vx*=Math.exp(-1.45*dt);p.x+=p.vx*dt;p.y+=p.vy*dt;
       if(p.y>h+3)return false;
