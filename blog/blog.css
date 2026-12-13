@@ -16,3 +16,12 @@ header.winter { position:relative; isolation:isolate }
 }
 
 header.winter{touch-action:pan-y pinch-zoom}
+
+/* Bağlantısız terminal simgesi */
+.social-profiles .terminal-mark{appearance:none;display:grid;place-items:center;flex:none;width:34px;height:36px;padding:0;border:0;border-radius:10px;background:transparent;color:#d6d4db;transition:color .18s,background .18s}
+.social-profiles .terminal-mark svg{width:25px;height:25px;background:#050505;border-radius:5px}
+.social-profiles .terminal-mark:is(:hover,:focus-visible,:active){color:#ff9e16;background:#39250f}
+.social-profiles .terminal-mark:focus-visible{outline:1px solid #ffa519}
+@media(max-width:540px){.social-profiles .terminal-mark{width:29px}}
+@media(max-width:365px){.social-profiles .terminal-mark{height:28px}}
+@media(max-width:760px) and (min-width:681px){.social-profiles a,.social-profiles .terminal-mark{width:29px}.social-profiles{margin-left:6px;padding-left:4px}}
